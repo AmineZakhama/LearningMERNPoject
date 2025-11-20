@@ -1,0 +1,132 @@
+:root {
+  --primary-color: #093B3B;
+  --secondary-color: #136E61;
+  --highlight-color: #EAF141;
+  --white-color: #ffffff;
+  --text-light: #d1d5db;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, var(--Primary900-color) 50%, var(--Secondary1-color) 120%);
+  display: flex;
+  width: auto;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+  padding: 0 60px;
+}
+
+@media (max-width: 991px) {
+  .header {
+    padding: 0 20px;
+  }
+}
+
+/* Navbar Container */
+.navContainer {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px 24px;
+}
+
+/* Navbar Wrapper */
+.navWrapper {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Logo + Navigation */
+.logoNavLinks {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo {
+  color: var(--white-color);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Navigation Links */
+.navLinks {
+  display: flex;
+  gap: 32px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.navLink {
+  text-decoration: none;
+  color: var(--text-light);
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: var(--highlight-color);
+}
+
+.activeNavLink {
+  border-bottom: 2px solid var(--highlight-color);
+  color: var(--white-color);
+  padding-bottom: 5px;
+}
+
+/* Authentication Buttons */
+.authButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.loginButton, .signupButton {
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.loginButton {
+  background: var(--secondary-color);
+  color: var(--white-color);
+}
+
+.signupButton {
+  background: var(--highlight-color);
+  color: var(--primary-color);
+}
+
+.loginButton:hover {
+  background: var(--highlight-color);
+  color: var(--primary-color);
+}
+
+.signupButton:hover {
+  background: var(--secondary-color);
+  color: var(--white-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navLinks {
+    gap: 20px;
+    font-size: 14px;
+  }
+
+  .authButtons {
+    gap: 10px;
+  }
+
+  .loginButton, .signupButton {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}

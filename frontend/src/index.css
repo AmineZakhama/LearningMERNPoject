@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+:root{
+  --Primary900-color :#093B3B;
+  --Primary700-color :#136E61;
+  --Secondary1-color :#22093B;
+  --Secondary2-color :#EAF141;
+  --Secondary3-color :#CCDDBE;
+  --Gray1-color :#1F1F1F;
+  --gray2-color :#BACAC7;
+  --gray3-color :#E8F6F3;
+  --White-color :#FFFFFF;
+
+
+}
+/*Dashbord*/
+
+:root {
+  --primary-color: #d67070;
+  --secondary-color: #2a2a2a;
+  --hover-color: #ff8585;
+  --text-color: #fff;
+  --background-color: #333;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,12 @@
+
+
+.card {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cardContent {
+  padding: 20px;
+}
+
+

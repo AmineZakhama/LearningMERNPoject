@@ -1,0 +1,89 @@
+
+.landingSection {
+  background: linear-gradient(135deg, var(--Secondary1-color) 30%, var(--Primary900-color) 100%);
+  
+  color: var(--White-color);
+  text-align: center;
+  padding: 20px 0;
+  font-size: 15px;
+  font-weight: 500;
+  width: auto;
+  box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.mainContent {  
+  display: flex;
+  justify-content: center;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.contentWrapper {
+  width: 100%;
+}
+
+.gridLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (max-width: 991px) {
+  .gridLayout {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.heroTitle {
+  color: var(--White-color);
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.heroSubtitle {
+  color: var(--White-color);
+  font-size: 18px;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.primaryCta {
+  background-color: var(--Secondary2-color);
+  color: var(--White-color);
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.secondaryCta {
+  background-color: transparent;
+  color: var(--White-color);
+  padding: 15px 25px;
+  border: 2px solid #333;
+  border-radius: 8px;
+}
+
+.imageContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.heroImage {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.1);
+}

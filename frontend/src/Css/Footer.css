@@ -1,0 +1,18 @@
+footer {
+    background: linear-gradient(1000deg, var(--Secondary1-color) 30%, var(--Primary900-color) 100%);
+    color: var(--White-color);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 15px;
+    font-weight: 500;
+    width: auto;
+    box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  @media (max-width: 768px) {
+    footer {
+      font-size: 13px;
+      padding: 15px 0;
+    }
+  }
+  

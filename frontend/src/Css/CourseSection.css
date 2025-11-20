@@ -1,0 +1,105 @@
+.courseSectionCS {
+  background-color: var(--Secondary3-color); /* Background color of the section */
+  width: auto;
+  padding: 40px 60px;
+}
+
+.headerCS {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.titleCS {
+  color: var(--Gray1-color);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.viewHistoryCS {
+  background-color: var(--Secondary2-color);
+  color: var(--Gray1-color);
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.viewHistoryCS:hover {
+  background-color: var(--Primary700-color);
+  color: var(--White-color);
+}
+
+.courseContainerCS {
+  display: flex;
+  justify-content: center;
+}
+
+.courseListCS {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Targeting CourseCard */
+.courseCard {
+  background-color: var(--White-color); /* White background for the CourseCard */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+  width: 100%;
+  max-width: 250px; /* Limit the width of each card */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+}
+
+.courseCard:hover {
+  transform: translateY(-5px); /* Slight hover effect */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Deeper shadow on hover */
+}
+
+buttonCS {
+  display: block;
+  width: 15%;
+  padding: 12px;
+  font-size: 18px;
+  color: var(--Primary900-color);
+  background-color: var(--Secondary2-color);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+/* Ajustement de la taille des images */
+.courseCard img {
+  width: 100%;
+  height: 120px; /* Adjusted for card size */
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px; /* Space between image and text */
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+  .courseSectionCS {
+    padding: 30px 20px;
+  }
+
+  .courseListCS {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .courseListCS img {
+    width: 180px;
+    height: 120px;
+  }
+
+  .courseCard {
+    max-width: 90%; /* Make the cards a bit larger on small screens */
+  }
+}
